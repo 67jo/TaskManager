@@ -5,7 +5,6 @@ import route from './routes/UserRoutes.js'
 export const server = express()
 
 server.use(cors({origin:'http://localhost:5173'}))
-
 server.use(express.json())
 server.use(route)
 
